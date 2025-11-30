@@ -1,0 +1,22 @@
+Algorithme: phrase
+var ph,v,m: chaine de caractere /*ph: nombre de caractere dans la phrase*/
+                                /*v: nombre de voyelles*/
+                                /*n: nombre de mots dans la phrase*/
+
+    i: entier
+
+Debut
+ecrire: ('saisir la phrase')
+  lire(phrase)
+ i=0
+ while(ph[i]<>'.')
+ ph=ph+1
+ecrire ('le nombre de caracteres=' )
+ if(ph[i]=' ')
+ n=n+1
+ecrire('le nombre de mots=' )
+ if(ph[i]=[a,e,o,u,y,A,E,O,U,Y])
+ v=v+1
+ecrire('le nombre de voyelles=' )
+ fin while
+Fin
